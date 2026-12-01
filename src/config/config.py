@@ -1,5 +1,5 @@
 """Central place for paths and column names. Change a path here, nowhere else."""
-"""pakaya"""
+"Anushka"
 
 
 DATA_RAW_PATH = "data/raw/sales.csv"
